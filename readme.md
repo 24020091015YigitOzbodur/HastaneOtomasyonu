@@ -38,7 +38,3 @@ Sistem üç ana kullanıcı rolü üzerinden yönetilmektedir:
 
 3. **Çalıştırma:**
    * `GirisGUI.java` dosyasını çalıştırarak sistemi başlatın.
-
-## 👤 İletişim
-**Yazılım Mühendisi Adayı:** Yiğit Özbodur  
-**Üniversite:** Kahramanmaraş İstiklal Üniversitesi
